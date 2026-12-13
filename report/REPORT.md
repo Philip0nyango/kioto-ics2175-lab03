@@ -5,7 +5,7 @@
 **Registration number:** ENB211-0048/2025
 **GitHub username:** Philip0nyango
 **Fork URL:**https://github.com/Philip0nyango/kioto-ics2175-lab03
-**Pull request URL:**https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/29
+**Pull request URL:**https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/30
 
 ## 1. Objective and environment
 
@@ -34,7 +34,7 @@ I worked on Windows using Code::Blocks with the MinGW GCC compiler(version 25.03
 ## 4. Links
 
 - Fork: https://github.com/Philip0nyango/kioto-ics2175-lab03
-- Pull request: https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/29
+- Pull request: https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/30
 
 ## 5. Reflection
 
